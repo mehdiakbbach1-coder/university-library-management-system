@@ -116,3 +116,14 @@ All routes below require a bearer token except login and health. Responses use `
 Book listing accepts optional `search` (or `q`) and `category` query parameters. The health route is `GET /api/health`.
 
 See [requirements](docs/requirements.md) for the implemented scope and [prompt history](docs/prompts/README.md) for development-stage notes.
+
+## Application Screenshots
+
+### Login Page
+![Login Page](docs/screenshots/login.png)
+
+### Admin Dashboard
+![Admin Dashboard](docs/screenshots/admin-dashboard.png)
+
+### Student Dashboard
+![Student Dashboard](docs/screenshots/student-dashboard.png)
